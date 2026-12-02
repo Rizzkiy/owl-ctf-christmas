@@ -181,6 +181,7 @@ Proyek ini tidak akan terwujud tanpa karya luar biasa dari komunitas open source
 ## 👤 Pembuat & Pengembang
 
 * **Rizki Catur Maulana** — *Lead Developer & Organizer*
+* **RikuLabs** — *Support Platform*
   * GitHub: [@Rizzkiy](https://github.com/Rizzkiy)
   * Institusi: SMKN 8 Malang / RikuLabs
 
